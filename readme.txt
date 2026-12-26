@@ -1,8 +1,8 @@
-=== Usama Admin Post Numbering ===
+=== Admin Post Numbering ===
 Contributors: usamakhalid14
 Tags: admin, posts, numbering, columns, list table
 Tested up to: 7.2
-Stable tag: 1.0.0
+Stable tag: 1.0.1
 License: GPL-2.0+
 License URI: https://opensource.org/licenses/GPL-2.0
 Text Domain: usama-admin-post-numbering
@@ -11,7 +11,7 @@ Add an automatic numbering (#) column to all post type list tables in the WordPr
 
 == Description ==
 
-**Usama Admin Post Numbering** enhances the WordPress admin by adding a clean, compact numbering (`#`) column to every post type list table (Posts, Pages, Products, etc.).  
+**Admin Post Numbering** enhances the WordPress admin by adding a clean, compact numbering (`#`) column to every post type list table (Posts, Pages, Products, etc.).  
 Each row receives an automatically generated sequence number that respects pagination — helping administrators quickly reference items without changing post data.
 
 It is:
@@ -61,6 +61,10 @@ Yes. WooCommerce products and other custom post types will display the numbering
 1. Screenshot 1: Example of numbered posts list in WordPress Admin.
 
 == Changelog ==
+
+= 1.0.1 =
+* Renamed the plugin to Admin Post Numbering.
+* Compatibility update for WordPress 7.2.
 
 = 1.0.0 =
 * Initial release with basic numbering column support for all post types.

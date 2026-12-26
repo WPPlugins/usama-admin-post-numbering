@@ -1,9 +1,9 @@
 <?php
 /**
- * Plugin Name: Usama Admin Post Numbering
+ * Plugin Name: Admin Post Numbering
  * Plugin URI:  https://profiles.wordpress.org/usamakhalid14/
  * Description: Adds a compact numbering (#) column to all post type list tables in the WordPress admin.
- * Version:     1.0.0
+ * Version:     1.0.1
  * Requires at least: 5.0
  * Requires PHP: 7.4
  * Author: Usama Khalid
@@ -17,7 +17,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'USAMA_APN_VERSION', '1.0.0' );
+define( 'USAMA_APN_VERSION', '1.0.1' );
 
 if ( ! class_exists( 'USAMA_APN_Admin_Post_Numbering' ) ) :
 
